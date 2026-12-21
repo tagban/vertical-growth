@@ -21,14 +21,17 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 |---|---|---|
 | macOS 11 or newer (Apple silicon and Intel) | `TallOrder-…-mac.zip` | Unzip and drag **Tall Order** to Applications. Signed and notarized by Apple. |
 | Windows 10 or 11 (64-bit) | `TallOrder-…-windows-x64.zip` | Unzip and run **Tall Order.exe**. Windows may warn that the app is unrecognized: choose **More info → Run anyway**. |
-| Linux (64-bit x86) | `TallOrder-…-linux-x64.tar.gz` | Unpack and run `./tall-order`. Needs OpenGL 3 and ALSA; built on Ubuntu 22.04. |
+| Linux (64-bit x86) | `TallOrder-…-linux-x64.tar.gz` | Unpack and run `./tall-order`. Needs OpenGL 3, ALSA and libudev; built on Ubuntu 22.04. |
+| Android 8 or newer | `TallOrder-…-android.apk` | Download it on your phone and open it; if Android asks, allow your browser to install apps. Not on Google Play yet. |
 
-iPhone and Android versions are on the way.
+An iPhone version is on the way.
 
 ## Features
 
-- A modern interface by default, or a 90s-style one with draggable tool windows; a phone layout with a tray of large buttons.
-- Several art styles, seasons and holidays, day and night, and generated sound and ambience.
+- A modern interface by default, or a 90s-style one with draggable tool windows; a phone layout with a tray of large buttons; a controller layout for Xbox, PlayStation and Switch Pro controllers and the Steam Deck.
+- Several art styles, seasons and holidays, day and night, and generated sound, ambience and music.
+- Every restaurant cuisine and café kind has its own look, from a sushi counter to an ice cream parlour.
+- Colour-blind friendly colours.
 - Lift shafts you can switch floors on and off in and add cars to; stairs, escalators and express lifts.
 - Events: VIP reviews, fire inspections, power cuts, festivals; raids and breakdowns in the bunker; flares and meteoroids on the station.
 - Getting-started goals that lead new players to their second star.
