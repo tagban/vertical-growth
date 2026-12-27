@@ -6,13 +6,13 @@ Start with one lobby and build. Fill it with homes, offices, cafés and cinemas,
 
 > **Free for now.** Vertical Growth is an early version and still being made, so downloads are free. That may change as it gets closer to a finished release.
 >
-> The current download, 0.2.3, still has the game's earlier name, **Tall Order**. The new name and logo come with the next version.
+> Up to version 0.2.3 the game was called **Tall Order**. Towers you built in it open in the new version.
 
 ## Three places to build
 
 ### Up: a skyscraper
 
-Take a tower from a few offices to a landmark of up to 200 floors. Offices pay rent, condos sell, hotel rooms book and cafés draw crowds, but everyone has to get around: lifts, stairs and escalators make or break you.
+Take a tower from a few offices to a landmark of up to 200 floors. Offices pay rent, companies lease or buy whole floors, condos sell, hotel rooms book and cafés draw crowds, but everyone has to get around: lifts, stairs and escalators make or break you.
 
 ![The top floors of a skyscraper in daylight: a full cinema, an event hall, a café and colourful flats](images/tower-close.webp)
 
@@ -22,9 +22,11 @@ Take a tower from a few offices to a landmark of up to 200 floors. Offices pay r
 
 ### Down: a shelter
 
-The hatch is the only way in, and everyone showers before they come through it. Dig as deep as 100 levels, keep the air, water, food and power going, and hold out against storms, breakdowns and raiders.
+The hatch is the only way in, and everyone showers before they come through it. Dig as deep as 100 levels, keep the air, water, food and power going, and hold out against storms, breakdowns and raiders. Later on, sink more shelters beside the first and join them with tunnels.
 
 ![An underground shelter below a ruined city, with showers at the hatch, generators, a farm and bunk rooms](images/shelter-close.webp)
+
+![Two shelters joined by a tunnel through the rock, with a small yellow mine train](images/shelter-joined.webp)
 
 ### Out: a space station
 
@@ -40,21 +42,21 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 
 | System | File | Notes |
 |---|---|---|
-| macOS 11 or newer (Apple silicon and Intel) | `TallOrder-…-mac.zip` | Unzip and drag **Tall Order** to Applications. Signed and notarized by Apple. |
-| Windows 10 or 11 (64-bit) | `TallOrder-…-windows-x64.zip` | Unzip and run **Tall Order.exe**. Windows may warn that the app is unrecognized: choose **More info → Run anyway**. |
-| Linux (64-bit x86) | `TallOrder-…-linux-x64.tar.gz` | Unpack and run `./tall-order`. Needs OpenGL 3, ALSA and libudev; built on Ubuntu 22.04. |
-| Android 8 or newer | `TallOrder-…-android.apk` | Download it on your phone and open it; if Android asks, allow your browser to install apps. Not on Google Play yet. |
+| macOS 11 or newer (Apple silicon and Intel) | `VerticalGrowth-…-mac.zip` | Unzip and drag **Vertical Growth** to Applications. Signed and notarized by Apple. |
+| Windows 10 or 11 (64-bit) | `VerticalGrowth-…-windows-x64.zip` | Unzip and run **Vertical Growth.exe**. Windows may warn that the app is unrecognized: choose **More info → Run anyway**. |
+| Linux (64-bit x86) | `VerticalGrowth-…-linux-x64.tar.gz` | Unpack and run `./vertical-growth`. Needs OpenGL 3, ALSA and libudev; built on Ubuntu 22.04. |
+| Android 8 or newer | `VerticalGrowth-…-android.apk` | Download it on your phone and open it; if Android asks, allow your browser to install apps. Not on Google Play yet. |
 
 An iPhone version is on the way.
 
 ## Features
 
-- A modern interface by default, or a 1990s-style one with draggable tool windows; a phone layout with a tray of large buttons; a controller layout for Xbox, PlayStation and Switch Pro controllers and the Steam Deck.
-- An optional 3D view for skyscrapers, in shapes from a triangle to a circle, and a space station you can turn and tilt.
+- A modern interface by default, or a 1990s-style one with draggable tool windows; a phone layout where you tap a lit spot, or slide and let go, to build; a controller layout for Xbox, PlayStation and Switch Pro controllers and the Steam Deck.
+- An optional 3D view for skyscrapers, in shapes from a triangle to a circle, and for joined shelters, and a space station you can turn and tilt.
 - Several art styles, seasons and holidays, day and night, and generated sound, ambience and music.
 - Every restaurant cuisine and café kind has its own look, from a sushi counter to an ice cream parlour.
 - Colour-blind friendly colours.
-- Lift shafts you can switch floors on and off in and add cars to; stairs, escalators and express lifts.
+- Lift shafts you can switch floors on and off in and add cars to; stairs, escalators and express lifts, with optional sky lobbies on every 15th floor.
 - Events: VIP reviews, fire inspections, power cuts and festivals; raids and breakdowns in the shelter; flares, meteoroids and alien traders on the station. A red alert takes you straight to any trouble.
 - Getting-started goals that lead new players to their second star.
 
